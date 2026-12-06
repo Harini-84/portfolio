@@ -1,0 +1,264 @@
+{
+  "site": {
+    "name": "Harini K",
+    "greeting": "Hello, I'm",
+    "tagline_words": [
+      "Curious by design",
+      "Learning in public",
+      "Building to understand"
+    ],
+    "tagline_lead": "",
+    "tagline_italic": "",
+    "hero_note": "Computer science postgraduate working from machine learning models to web applications and connected devices.",
+    "headline": "Computer science postgraduate building software, from machine learning models to web applications and connected devices.",
+    "location": "Madurai, Tamil Nadu · MSc Computer Science, PSG College of Arts & Science, graduating 2027",
+    "focus": [
+      "Applied AI and machine learning",
+      "Cybersecurity",
+      "Full-stack development"
+    ],
+    "email": "harini8422@gmail.com",
+    "profiles": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/harini-k-8422h",
+        "handle": "harini-k-8422h"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Harini-84",
+        "handle": "Harini-84"
+      },
+      {
+        "label": "LeetCode",
+        "url": "https://leetcode.com/u/0w3ahoyw8D/",
+        "handle": "0w3ahoyw8D"
+      }
+    ],
+    "resume": "Harini-K-Resume.pdf"
+  },
+  "projects": [
+    {
+      "id": "feedback-analyzer",
+      "title": "Smart Customer Feedback Analyzer",
+      "stack": [
+        "Next.js",
+        "Django",
+        "FastAPI",
+        "Python",
+        "DistilBERT",
+        "Scikit-learn",
+        "PostgreSQL"
+      ],
+      "short": "Classifies the sentiment of customer feedback and identifies the topics customers raise.",
+      "problem": "Businesses collect large volumes of customer feedback that is slow to read and summarise by hand.",
+      "built": "A full-stack application with a Next.js front end, Django and FastAPI services, a DistilBERT model for language understanding, Scikit-learn for classical ML, and PostgreSQL for storage.",
+      "result": "Sentiment classification and topic identification from customer feedback.",
+      "github": "",
+      "demo": "",
+      "images": []
+    },
+    {
+      "id": "carbon-footprint",
+      "title": "Carbon Footprint Monitoring System",
+      "stack": [
+        "Arduino IDE",
+        "Python",
+        "ThingSpeak"
+      ],
+      "short": "An IoT system that measures the carbon dioxide released by an electronic application.",
+      "problem": "The carbon dioxide released by an electronic application is hard to see without measurement.",
+      "built": "An IoT system that collects readings with Arduino, analyses them in Python and sends them to ThingSpeak for monitoring over time.",
+      "result": "The amount of carbon dioxide released by an electronic application.",
+      "github": "",
+      "demo": "",
+      "images": []
+    }
+  ],
+  "about": [
+    "I'm a computer science postgraduate who likes working across the stack, from data and models to backends and interfaces. My projects include a full-stack feedback analysis tool built on transformer models and an IoT system that measures carbon emissions. I've also gone deeper into two areas through formal coursework: AI (RAG and agentic systems, prompt engineering) and cybersecurity (Google's professional certificate, networking fundamentals, and generative AI for security).",
+    "I enjoy picking up unfamiliar problems and tools, and I've coordinated technical events and completed leadership training alongside my studies. I'm interested in roles where I can build, solve problems and keep growing, across software, AI and security."
+  ],
+  "skills": [
+    {
+      "group": "Languages",
+      "items": [
+        "Python",
+        "Java",
+        "C",
+        "C#",
+        "PHP"
+      ]
+    },
+    {
+      "group": "Frameworks and libraries",
+      "items": [
+        "Next.js",
+        "Django",
+        "FastAPI",
+        "Scikit-learn"
+      ]
+    },
+    {
+      "group": "Data and tools",
+      "items": [
+        "PostgreSQL",
+        "Arduino IDE",
+        "ThingSpeak"
+      ]
+    },
+    {
+      "group": "Security and networking",
+      "items": [
+        "Networking fundamentals",
+        "Cybersecurity fundamentals"
+      ]
+    },
+    {
+      "group": "Design",
+      "items": [
+        "Figma",
+        "Canva"
+      ]
+    },
+    {
+      "group": "Productivity",
+      "items": [
+        "Google Workspace",
+        "MS Office"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "M.Sc Computer Science",
+      "school": "PSG College of Arts & Science, Coimbatore",
+      "years": "2025–2027 (expected)",
+      "score": "90% so far"
+    },
+    {
+      "degree": "B.Sc Computer Science",
+      "school": "Lady Doak College, Madurai",
+      "years": "2022–2025",
+      "score": "89%"
+    },
+    {
+      "degree": "Higher Secondary (XII)",
+      "school": "Lakshmi School, Madurai",
+      "years": "2021–2022",
+      "score": "96%"
+    }
+  ],
+  "certifications": [
+    {
+      "group": "AI and machine learning",
+      "items": [
+        {
+          "name": "IBM RAG and Agentic AI Professional Certificate",
+          "issuer": "Coursera",
+          "year": "2026"
+        },
+        {
+          "name": "Generative AI: Prompt Engineering Basics",
+          "issuer": "Coursera",
+          "year": "2025"
+        }
+      ]
+    },
+    {
+      "group": "Security and networking",
+      "items": [
+        {
+          "name": "Generative AI: Boost Your Cybersecurity Career",
+          "issuer": "Coursera",
+          "year": "2026"
+        },
+        {
+          "name": "Demystifying Networks",
+          "issuer": "NPTEL",
+          "year": "2025"
+        },
+        {
+          "name": "Google Cybersecurity Professional Certificate",
+          "issuer": "Coursera",
+          "year": "2024"
+        }
+      ]
+    }
+  ],
+  "recognition": {
+    "awards": [
+      "G.D. Joseph Memorial Prize, Best Candidate in B.Sc Computer Science, Lady Doak College, 2026",
+      "PKM Chelliah Award for Proficiency in Computer Science, Lakshmi School, 2022",
+      "Annai Parasakthi Award for Proficiency in Mathematics, Lakshmi School, 2022"
+    ],
+    "leadership": [
+      "Coordinator, TECHFEST inter-department event, PSG College of Arts & Science, 2026",
+      "Coordinator, TECHNOVERSE inter-department event, Lady Doak College, 2025",
+      "Leadership Training, Phases 1 and 2, Lady Doak College, 2024–2025"
+    ],
+    "conferences": [
+      "International Conference on AI and Quantum Computing, Lady Doak College, 2025"
+    ]
+  },
+  "timeline": [
+    {
+      "title": "Higher Secondary (XII), Lakshmi School",
+      "start": 2021,
+      "end": 2022
+    },
+    {
+      "title": "B.Sc Computer Science, Lady Doak College",
+      "start": 2022,
+      "end": 2025
+    },
+    {
+      "title": "Leadership Training, Phases 1 and 2, Lady Doak College",
+      "start": 2024,
+      "end": 2025
+    },
+    {
+      "title": "M.Sc Computer Science, PSG College of Arts & Science",
+      "start": 2025,
+      "end": 2027,
+      "note": "expected"
+    },
+    {
+      "title": "Coordinator, TECHNOVERSE inter-department event, Lady Doak College",
+      "start": 2025
+    },
+    {
+      "title": "International Conference on AI and Quantum Computing, Lady Doak College",
+      "start": 2025
+    },
+    {
+      "title": "G.D. Joseph Memorial Prize, Best Candidate in BSc Computer Science, Lady Doak College",
+      "start": 2026
+    },
+    {
+      "title": "Coordinator, TECHFEST inter-department event, PSG College of Arts & Science",
+      "start": 2026
+    }
+  ],
+  "now": {
+    "label": "Right now",
+    "items": [
+      {
+        "k": "Studying",
+        "v": "MSc Computer Science at PSG College of Arts & Science"
+      },
+      {
+        "k": "Learning",
+        "v": "RAG and agentic AI systems"
+      },
+      {
+        "k": "Exploring",
+        "v": "Cybersecurity and networking"
+      }
+    ]
+  },
+  "contact": "I'm open to Entry-Level Roles and Internships across software development, AI/ML, cybersecurity and related areas. The easiest way to reach me is by email.",
+  "contact_details": {
+    "location": "Tamil Nadu"
+  }
+}
